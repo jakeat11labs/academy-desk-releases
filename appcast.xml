@@ -1,9 +1,31 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Academy Desk</title>
-    <link>https://github.com/jakeat11labs/academy-desk-releases/releases</link>
-    <description>Signed macOS updates for Academy Desk</description>
-    <language>en</language>
-  </channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Academy Desk</title>
+        <link>https://github.com/jakeat11labs/academy-desk-releases/releases</link>
+        <description>Signed macOS updates for Academy Desk</description>
+        <language>en</language>
+        <item>
+            <title>1.0</title>
+            <pubDate>Fri, 11 Dec 2026 15:35:20 -0600</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Academy management
+
+- View Customer Academy and Partner Academy separately, or see both in Everything.
+- Find people and learners by name, affiliation, segment, certification, and enrollment status. Full names appear when WorkRamp provides them.
+- Review certificates, learning path completions, and training activity. Group results by program and export CSVs.
+- See which certification recipients clicked LinkedIn’s Add to profile button.
+- Review ElevenAgents 101 activity in Everything when ElevenLabs is connected.
+
+### Mac app and updates
+
+- Manage connections and appearance in Settings, with three Dock icons to choose from.
+- Connect local MCP clients and opt in to sharing aggregate reports with them.
+- Check for signed updates from the Academy Desk menu. This build supports macOS 26 and later on Apple silicon and supported Intel Macs.
+]]></description>
+            <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.0-5/Academy-Desk-1.0-5.zip" length="12605882" type="application/octet-stream" sparkle:edSignature="MxmmKcht3ETSJZpokMRcA+3JtEkMKYMmb4EEMtaB/btB/nCHiqhe1KBhQpih6Dwe9+n2cosPsII3EEG349jsBQ=="/>
+        </item>
+    </channel>
 </rss>
