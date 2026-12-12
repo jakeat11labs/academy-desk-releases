@@ -6,6 +6,42 @@
         <description>Signed macOS updates for Academy Desk</description>
         <language>en</language>
         <item>
+            <title>1.3</title>
+            <pubDate>Fri, 11 Dec 2026 22:49:39 -0600</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Customer teams
+
+- Create a team from People, a learner profile or Customer Academy → Teams. Import a roster, filter learner progress and export a CSV.
+- See who completed ElevenAgents 101 and who earned a certificate. Incomplete membership data blocks segment previews and access checks.
+- Preview invitations, segment membership changes and assignments. Apply changes and set Team Lead permissions in WorkRamp. Desk can record a manual access check on your Mac.
+- Optionally let local MCP clients see anonymous team IDs and counts and suggest a review. Suggestions expire after 30 minutes. They cannot change WorkRamp.
+
+### Overview and learner profiles
+
+- Group registrations, completions and certifications by day, week or month over 7, 30 or 90 days. Select a point or bar to compare its records with the same number of days in the previous period.
+- Select a bar in Program overview, Agent dashboard or El insights to inspect the matching certificates or conversations. Each page remembers its grouping during the session.
+- Compare agent call volumes, LinkedIn clicks and training progress with color-coded bars.
+- Recognize Everything, Customer Academy and Partner Academy by their custom icons in the academy switcher.
+- Open in Everything by default. You can still choose Customer Academy or Partner Academy at launch in Settings.
+- On Overview, open the records behind each total, spot new enrollments and awards, and find learners who may need a check-in.
+- Review individual certification history, lesson progress, LinkedIn button clicks and activity in one profile.
+
+### Agent review
+
+- Compare lesson scenarios with hosted defaults. Rerun selected synthetic tests after confirmation. ElevenLabs usage charges may apply.
+- Compare evaluation results with practice calls in Calibration and save your judgment locally.
+- Inspect technical failures and compare questions asked of El across two periods in Everything.
+
+### Navigation
+
+- Use the View menu or ⌘[ and ⌘] for page history. Choose dates and certifications from menus that keep the current selection visible.
+- Follow loading progress on empty pages and see completed counts for course performance and LinkedIn checks.
+]]></description>
+            <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.3-8/Academy-Desk-1.3-8.zip" length="22019406" type="application/octet-stream" sparkle:edSignature="pipowra19eTivz8MZPXzMIzcDH+DksoZQbQTda/j5lcU7ChzIDUbkN4xnJ6W8r/5Me+cMmX9Xn1dTdPzxKE6Bg=="/>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Fri, 11 Dec 2026 19:15:08 -0600</pubDate>
             <sparkle:version>6</sparkle:version>
