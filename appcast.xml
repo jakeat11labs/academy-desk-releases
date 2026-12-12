@@ -6,6 +6,32 @@
         <description>Signed macOS updates for Academy Desk</description>
         <language>en</language>
         <item>
+            <title>1.1</title>
+            <pubDate>Fri, 11 Dec 2026 19:15:08 -0600</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### ElevenLabs
+
+- Open the Agent dashboard from any Academy view. Compare course agents or your whole workspace, then select an agent to explore conversations, minutes, costs and outcomes.
+- Review individual calls, see reported errors and missed evaluation criteria, and jump from transcript timestamps to the recording when available.
+- Explore El insights by starting page and date range. Search learner messages, review likely or repeated questions, and open the conversations behind them.
+
+### People and reporting
+
+- See fuller names and email addresses in People and Learners. Search by email, copy an address or filter People to full names only.
+- Filter and sort reports, drill into individual records, and export grouped CSVs with matching counts and the totals behind each rate. Unknown LinkedIn activity stays out of click rates.
+- Reuse encrypted daily reports after relaunch. Check the last update time or use the refresh arrow or Command-R for fresh data. Course performance displays the completed results together.
+
+### Mac experience
+
+- Start with a larger window and consistent toolbars. The sidebar adapts to smaller windows and Course performance keeps column headings visible.
+- Go directly to the correct connection settings when an API key is missing. Changing connections turns off MCP sharing. Transcripts and recordings stay out of the report cache and MCP.
+- Fix a crash when opening Learners and keep search and filter controls stable when switching views.
+]]></description>
+            <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.1-6/Academy-Desk-1.1-6.zip" length="15560323" type="application/octet-stream" sparkle:edSignature="3cMW7WKNqXfBgvuRbcJDNPKwbTH8zDtCfs/PJ9Ej+ja4gyya1JVr1Zt7gP7PGOC2TrSK1+jc3qDGqEXFTh+OAA=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Fri, 11 Dec 2026 15:35:20 -0600</pubDate>
             <sparkle:version>5</sparkle:version>
