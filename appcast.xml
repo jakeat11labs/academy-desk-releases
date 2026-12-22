@@ -6,6 +6,30 @@
         <description>Signed macOS updates for Academy Desk</description>
         <language>en</language>
         <item>
+            <title>1.5</title>
+            <pubDate>Mon, 21 Dec 2026 19:14:01 -0600</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Today on Overview
+
+- See new Academy signups, lesson activity and certifications by hour. Compare today with yesterday through the same local time. Select a total or an hour to see the people behind it.
+- Signups count active accounts by creation date. Pending invitations and deactivated accounts are excluded.
+
+### Agents 101 Founding Class
+
+- Open the silver tracker in Customer Academy or Everything to see the same global counts and claims, including partners. Earlier graduates qualify separately from the next 1,100 starting December 21, 2026 at 9:07:30 a.m. Chicago time.
+- Select **To invite** to review one graduate or a filtered group. Customer Academy limits invitations to customers. Everything lets you invite across audiences.
+- Confirming adds the reviewed contacts to the Founding Class segment in WorkRamp. Desk verifies access afterward. Graduates claim their certificate in Academy.
+- Accounts with missing or shared email addresses and inactive graduates appear under **Needs review**.
+
+### Course Health
+
+- Check both Agents 101 certifications against the same 36 training items in order. Desk now distinguishes training IDs from their placements and highlights all eight knowledge checks.
+]]></description>
+            <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.5-17/Academy-Desk-1.5-17.zip" length="28916778" type="application/octet-stream" sparkle:edSignature="YM5qivL50xPEE8XxU1HMPo6WfjICNPG25HkKeNUKKZQAy2N+sQG7SEpN4KNAaBS46Y4gmwhoxq3EimImiR3KDg=="/>
+        </item>
+        <item>
             <title>1.4</title>
             <pubDate>Wed, 16 Dec 2026 18:17:10 -0600</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -95,32 +119,6 @@
 - Follow loading progress on empty pages and see completed counts for course performance and LinkedIn checks.
 ]]></description>
             <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.3-8/Academy-Desk-1.3-8.zip" length="22019406" type="application/octet-stream" sparkle:edSignature="pipowra19eTivz8MZPXzMIzcDH+DksoZQbQTda/j5lcU7ChzIDUbkN4xnJ6W8r/5Me+cMmX9Xn1dTdPzxKE6Bg=="/>
-        </item>
-        <item>
-            <title>1.1</title>
-            <pubDate>Fri, 11 Dec 2026 19:15:08 -0600</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### ElevenLabs
-
-- Open the Agent dashboard from any Academy view. Compare course agents or your whole workspace, then select an agent to explore conversations, minutes, costs and outcomes.
-- Review individual calls, see reported errors and missed evaluation criteria, and jump from transcript timestamps to the recording when available.
-- Explore El insights by starting page and date range. Search learner messages, review likely or repeated questions, and open the conversations behind them.
-
-### People and reporting
-
-- See fuller names and email addresses in People and Learners. Search by email, copy an address or filter People to full names only.
-- Filter and sort reports, drill into individual records, and export grouped CSVs with matching counts and the totals behind each rate. Unknown LinkedIn activity stays out of click rates.
-- Reuse encrypted daily reports after relaunch. Check the last update time or use the refresh arrow or Command-R for fresh data. Course performance displays the completed results together.
-
-### Mac experience
-
-- Start with a larger window and consistent toolbars. The sidebar adapts to smaller windows and Course performance keeps column headings visible.
-- Go directly to the correct connection settings when an API key is missing. Changing connections turns off MCP sharing. Transcripts and recordings stay out of the report cache and MCP.
-- Fix a crash when opening Learners and keep search and filter controls stable when switching views.
-]]></description>
-            <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.1-6/Academy-Desk-1.1-6.zip" length="15560323" type="application/octet-stream" sparkle:edSignature="3cMW7WKNqXfBgvuRbcJDNPKwbTH8zDtCfs/PJ9Ej+ja4gyya1JVr1Zt7gP7PGOC2TrSK1+jc3qDGqEXFTh+OAA=="/>
         </item>
     </channel>
 </rss>
