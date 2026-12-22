@@ -6,6 +6,25 @@
         <description>Signed macOS updates for Academy Desk</description>
         <language>en</language>
         <item>
+            <title>1.7</title>
+            <pubDate>Tue, 22 Dec 2026 11:45:38 -0600</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Trends and saved reports
+
+- Open Trends to compare signups, lesson registrations, completions and certifications across complete days or custom date ranges. Check daily averages, growth, rolling seven-day averages and cumulative totals.
+- Compare Everything, Customer Academy and Partner Academy side by side. Mark campaigns on the chart or compare launch day with the preceding three weeks.
+- Save a live view or a frozen snapshot on your Mac. Export daily values as CSV, save a chart as PNG or PDF, or edit and copy a summary.
+
+### Charts and MCP
+
+- Hover over a chart bar or line point to see its date and exact count. Comparison charts also show the earlier date and count. The visual MCP dashboard supports keyboard focus as well.
+- Ask an MCP client to refresh shared reports while Academy Desk is running. Clients can show progress, check which sources updated and tell you when a report is still loading or unavailable.
+]]></description>
+            <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.7-19/Academy-Desk-1.7-19.zip" length="64684128" type="application/octet-stream" sparkle:edSignature="z6K0vJ049Z7l6gQVr2vLK+y2sqE3aYGVIqQejy8edaAU1UHLASlp+2cI2e3Aas8iCxQiM/j4hKxNVQdGdM4PCw=="/>
+        </item>
+        <item>
             <title>1.6</title>
             <pubDate>Tue, 22 Dec 2026 09:19:35 -0600</pubDate>
             <sparkle:version>18</sparkle:version>
@@ -55,61 +74,6 @@
 - Check both Agents 101 certifications against the same 36 training items in order. Desk now distinguishes training IDs from their placements and highlights all eight knowledge checks.
 ]]></description>
             <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.5-17/Academy-Desk-1.5-17.zip" length="28916778" type="application/octet-stream" sparkle:edSignature="YM5qivL50xPEE8XxU1HMPo6WfjICNPG25HkKeNUKKZQAy2N+sQG7SEpN4KNAaBS46Y4gmwhoxq3EimImiR3KDg=="/>
-        </item>
-        <item>
-            <title>1.4</title>
-            <pubDate>Wed, 16 Dec 2026 18:17:10 -0600</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### Overview activity
-
-- Choose 7 days, 30 days, 90 days or All time in a single control. The chart groups dates automatically. All time shows the full WorkRamp history and the number of distinct learners behind each total.
-
-### ElevenAgents 101 Founding Class
-
-- In Everything, select the silver coin on Overview or the ElevenAgents 101 program page to see the first 1,100 people to earn the certification. Each person counts once, in order of their first award.
-- Search by name, email or place, such as #12. The @elevenlabs.io filter keeps the original places. Select a founder to open their profile.
-- Refresh the list directly from WorkRamp. Matching award times share a place. A tie across the last available places is flagged for review.
-
-### Certification filters
-
-- Select @elevenlabs.io only in People, Learners, Overview records, Certificates or Gradebook’s Certificate validity view. Combine it with a certification and Certified to see who earned an award using an ElevenLabs email address.
-
-### Performance
-
-- Refresh Overview faster. Academy Desk starts loading training activity alongside the roster and fetches the last 90 days of conversation metadata in three date ranges.
-- Open Course performance using a complete, current training report. Switching Academy views can reuse the same download and applies the selected audience’s filters again.
-- Search and sort large reports, compare customer teams and regroup 90-day charts faster.
-- Check the next certificate as soon as a lookup finishes, with up to three people in progress at once.
-- Open and search large learner lists faster. Spend less time waiting for People and saved reports to load.
-- Search grading records, filter certificate validity and export Gradebook CSV files faster.
-- Course Health counts follow-ups without rebuilding learner records. Gradebook avoids re-sorting the table at each progress update.
-
-### Reporting reliability
-
-- Gradebook queue access ends when Desk exits, including an unexpected quit. The helper checks the current sharing session on every read. Related reports publish together.
-- Certificate rows, details, exports and shared counts agree on the time of the check. CSV exports include that time.
-- If a program recheck fails, Course Health, Gradebook and MCP flag the failure and retain the last usable check for that audience and roster.
-- Course Health opens Gradebook for the exact certification. Overview shortcuts filter to the reviews or expiring and expired awards behind each count.
-- Course Health, reporting and Gradebook use one reviewed catalog for audience membership, training order and retired Paths.
-
-### Course Health and reporting
-
-- Check the three certification curricula against the December 13 baseline. See missing items, changed ElevenAgents 101 training IDs and order, plus settings that require manual verification.
-- Review active, expiring and expired certificates, renewal eligibility and repeat attempts in Gradebook. Check results help explain a follow-up without granting credit.
-- Find marked partners in other programs from Partner Academy. Retired Paths remain in Path history.
-- Profiles can load one learner’s registrations. Reports reuse contact histories and refresh recent awards with a weekly full reconciliation.
-- Share scoped Course Health and certificate validity totals with local MCP clients. Individual follow-up references still require separate consent.
-
-### Gradebook
-
-- Open Certificate follow-up to find learners at 100% in a full certification with no award recorded. The list covers ElevenAgents 101 and both partner certifications. Filter by affiliation and distinguish automatic award checks from pending partner certificates and explicit grading requests. Verify external submissions separately.
-- Search grading records, filter by program, result or segment, inspect scores and open learner profiles. Optional program checks read certification and path histories. Review submissions and give feedback in WorkRamp.
-- Export filtered records with or without names and optionally receive local alerts when new flags appear after a refresh.
-- Share Gradebook counts with local MCP clients. A separate switch shares follow-up references without learner names, email addresses or individual scores.
-]]></description>
-            <enclosure url="https://github.com/jakeat11labs/academy-desk-releases/releases/download/v1.4-16/Academy-Desk-1.4-16.zip" length="28344783" type="application/octet-stream" sparkle:edSignature="uJQ3isWZGqHx63RPsyUiQRo0R13XIeKmUBs7zIy2x54nNEsR31f6jVUG86rtDcFsIsphcvxESWr6vcZus723Dw=="/>
         </item>
     </channel>
 </rss>
